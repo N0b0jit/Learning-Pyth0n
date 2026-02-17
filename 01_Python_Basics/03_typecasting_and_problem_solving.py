@@ -37,25 +37,6 @@ print(text.title())      # First Letter Capital
 print(text.strip())      # Removes leading/trailing spaces
 print(text.replace("python", "Java")) # Replaces words
 
-# -----------------------------------------------------------------
-# 3. PROBLEM SOLVING - PRACTICE
-# -----------------------------------------------------------------
-
-# Problem 1: Take user's birth year and calculate their age.
-# -------------------------------------------------------
-# current_year = 2025
-# birth_year = input("Enter your birth year: ")
-# # birth_year is a string, we need to convert it to int to subtract
-# age = current_year - int(birth_year)
-# print("You are", age, "years old.")
-
-# Problem 2: Take two numbers from user and add them.
-# ---------------------------------------------------
-# num1 = float(input("Enter first number: "))
-# num2 = float(input("Enter second number: "))
-# result = num1 + num2
-# print("Sum is:", result)
-
 # EXPERT TIP: You can do typecasting directly on input()
 # value = int(input("Number: ")) 
 
