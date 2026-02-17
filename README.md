@@ -11,19 +11,19 @@ This module covers the core fundamentals of Python programming.
 - **[Typecasting](./01_Python_Basics/03_typecasting_and_problem_solving.py)**: Converting between data types (string to int, etc.).
 - **[Operators](./01_Python_Basics/04_operators.py)**: Math, comparisons, and logic.
 - **[Conditionals](./01_Python_Basics/05_conditional_statements.py)**: Making decisions with `if`, `elif`, and `else`.
+- **[String Methods](./01_Python_Basics/06_string_methods.py)**: Complete mastery of text manipulation (Slicing, Cleaning, Searching, & Casing).
 
 ### 📂 Module 2: Loops and Lists
 Learning how to handle data sequences and automation.
 - **[Loops](./02_Loops_and_Lists/01_loops.py)**: `for` and `while` loops, break/continue, and nested iteration.
 - **[Lists](./02_Loops_and_Lists/02_lists.py)**: Creating, slicing, and modifying lists. Includes **List Comprehension**.
 
-### 📂 [Problem Solving](./problem_solving.py)
-A dedicated file containing solutions to common beginner problems:
-- Area Calculator
-- Even/Odd Checker
-- Pattern Printing
-- Billing System Simulation
-- Digit counting
+### 📂 [Comprehensive Practice Problems](./03_Comprehensive_Problems.py)
+A **Master Workbook** containing 15+ solved problems categorized by topic:
+- **Basics**: Age Calculator, Area Calculator, Temperature Conversion.
+- **Logic**: Prime Numbers, Fibonacci Series, Pattern Printing.
+- **Strings**: Palindrome Check, Text Cleaning, Vowel Counting.
+- **Real World**: Supermarket Billing System Simulation.
 
 ---
 
